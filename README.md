@@ -9,7 +9,7 @@ The objective was not only to prepare the data for analysis but also to answer p
 - [Business Problem](#business-problem)
 - [Dataset Source](#dataset-source)
 - [Data Cleaning](#data-cleaning)
-- [How did revenue change throughout the year?](#how-did-revenue-change-throughout-the-year?)
+- [Business Question 1: Revenue Over Time](#1-how-did-revenue-change-throughout-the-year)
 - [Business Question 2: Category Comparison](#business-question-2)
 - [Business Question 3: Revenue Concentration](#business-question-3)
 - [Business Question 4: Payment & Order Type](#business-question-4)
