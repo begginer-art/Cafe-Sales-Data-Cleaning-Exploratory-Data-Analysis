@@ -5,6 +5,17 @@ The objective was not only to prepare the data for analysis but also to answer p
 
 **Tools:** MySQL (data cleaning, EDA) · Tableau (Charts)
 
+## Table of Contents
+- [Business Problem](#business-problem)
+- [Dataset Source](#dataset-source)
+- [Data Cleaning](#data-cleaning)
+- [Business Question 1: Revenue Over Time](#business-question-1)
+- [Business Question 2: Category Comparison](#business-question-2)
+- [Business Question 3: Revenue Concentration](#business-question-3)
+- [Business Question 4: Payment & Order Type](#business-question-4)
+- [Key Recommendations](#key-recommendations)
+- [Limitations](#limitations)
+
 ## **Executive Summary**
 
 After cleaning 10,000 cafe transactions, the analysis found:
