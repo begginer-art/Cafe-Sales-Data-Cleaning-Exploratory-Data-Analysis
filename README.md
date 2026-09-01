@@ -9,12 +9,12 @@ The objective was not only to prepare the data for analysis but also to answer p
 - [Business Problem](#business-problem)
 - [Dataset Source](#dataset-source)
 - [Data Cleaning](#data-cleaning)
-- [Business Question 1: Revenue Over Time](#1-how-did-revenue-change-throughout-the-year)
+- [ How did revenue change throughout the year?](#1-how-did-revenue-change-throughout-the-year)
 - [Business Question 2: Category Comparison](#business-question-2)
 - [Business Question 3: Revenue Concentration](#business-question-3)
 - [Business Question 4: Payment & Order Type](#business-question-4)
-- [Key Recommendations](#key-recommendations)
 - [Limitations](#limitations)
+- [Recommendations](#recommendations)
 
 ## **Executive Summary**
 
@@ -266,3 +266,6 @@ This distinction suggests that a single promotional strategy is unlikely to maxi
 
 * The available data does not indicate that one order channel should be prioritized over the others based on revenue alone. Improving the completeness of order-type data would be valuable before making channel-specific investment decisions.
 
+## Recommendations
+
+## Limitations
