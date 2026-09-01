@@ -6,15 +6,17 @@ The objective was not only to prepare the data for analysis but also to answer p
 **Tools:** MySQL (data cleaning, EDA) · Tableau (Charts)
 
 ## Table of Contents
+- [Executive Summary](#executive-summary)
 - [Business Problem](#business-problem)
 - [Dataset Source](#dataset-source)
 - [Data Cleaning](#data-cleaning)
-- [ How did revenue change throughout the year?](#1-how-did-revenue-change-throughout-the-year)
-- [Business Question 2: Category Comparison](#business-question-2)
-- [Business Question 3: Revenue Concentration](#business-question-3)
-- [Business Question 4: Payment & Order Type](#business-question-4)
-- [Limitations](#limitations)
+- [How did revenue change throughout the year?](#1-how-did-revenue-change-throughout-the-year)
+- [How do product categories differ in revenue contribution, purchase frequency, and transaction value?](#2-how-do-product-categories-differ-in-revenue-contribution-purchase-frequency-and-transaction-value)
+- [Which products are the revenue drivers and how concentrated is that revenue?](#3-which-products-are-the-revenue-drivers-and-how-concentrated-is-that-revenue)
+- [How do customers order and pay?](#4-how-do-customers-order-and-pay)
 - [Recommendations](#recommendations)
+- [Limitations](#limitations)
+
 
 ## **Executive Summary**
 
@@ -134,7 +136,7 @@ Rather than imputing unsupported values or removing the records during cleaning,
 This approach maintains data integrity while ensuring that reported business metrics are based only on complete and reliable transaction data.
 
 ## Business Questions
-**1. How did revenue change throughout the year?**
+## **1. How did revenue change throughout the year?**
 
 <p align="left">
 <img width="680" height="365" alt="image" src="https://github.com/user-attachments/assets/7ec4c393-1f3f-4340-afec-e27278f4069d" />
@@ -197,7 +199,7 @@ Although Food remained the highest-revenue category overall, it recorded its fir
 
 
 
-**2.How do product categories differ in revenue contribution, purchase frequency, and transaction value?**
+## **2. How do product categories differ in revenue contribution, purchase frequency, and transaction value?**
 
 <img width="560" height="365" alt="image" src="https://github.com/user-attachments/assets/81e82f53-57dc-42ea-ac76-a0b7114a259b" />
 
@@ -213,7 +215,7 @@ Although Food remained the highest-revenue category overall, it recorded its fir
 
 * By AOV the food leads by a wide margin (113606.51 for food VS 83139.41 for dessert VS 79292.02 for drinks)
 
-**3. Which products are the revenue drivers and how concentrated is that revenue?** 
+## **3. Which products are the revenue drivers and how concentrated is that revenue?** 
 
 <p align="left">
 <img width="680" height="361" alt="image" src="https://github.com/user-attachments/assets/f113546c-0883-463d-8416-ca3db9d431be" />
@@ -245,7 +247,7 @@ This distinction suggests that a single promotional strategy is unlikely to maxi
 
 * Because this dataset contains only transaction-level sales data, the effectiveness of specific promotional strategies cannot be validated without additional information such as marketing campaigns, customer segments, or channel performance.
 
-**4. How do customers order and pay?**
+## **4. How do customers order and pay?**
 
 **Payment Methods**
 
