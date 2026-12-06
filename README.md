@@ -230,8 +230,6 @@ The top five menu items generated approximately 50% of total revenue, while the 
 
 * Buttermilk Fried Chicken ranked third in revenue (73.1M, 8.30%) and had the second-highest AOV.
 
-**Business Insight**
-
 The three highest-performing products generate revenue through different mechanisms:
 
 * Caramel Machiato succeeds through high sales volume.
@@ -240,12 +238,6 @@ The three highest-performing products generate revenue through different mechani
 
 This distinction suggests that a single promotional strategy is unlikely to maximize revenue across all top-performing products.
 
-**Recommendation**
-* Focus on maintaining purchase volume for Caramel Machiato through visibility and customer engagement.
-
-* Preserve the premium positioning of Beef Carbonara Pasta and Buttermilk Fried Chicken, as discounting could reduce the price advantage that drives their performance.
-
-* Because this dataset contains only transaction-level sales data, the effectiveness of specific promotional strategies cannot be validated without additional information such as marketing campaigns, customer segments, or channel performance.
 
 ## **4. How do customers order and pay?**
 
@@ -270,4 +262,25 @@ This distinction suggests that a single promotional strategy is unlikely to maxi
 
 ## Recommendations
 
+1. **Try a drink + food or dessert combo to lift spend per visit.** Run the combo for a few weeks. Success is a higher average transaction value on drink purchases without a huge drop in drink volume.
+
+2. **Keep card and digital wallet payments reliable above all else.** Debit card (32.75%) and digital wallet (31.87%) together carry about 65% of all revenue
+
+3. **Feature Beef Carbonara Pasta and Buttermilk Fried Chicken instead of discounting them.** Try menu placement or staff suggestions for four weeks.
+
+
 ## Limitations
+
+**Synthetic data.** The dataset is synthetic, so the findings describe patterns in generated data, not a real café. Marketing, operations, customer, and cost data were not available to explain any of the movements.
+
+**Rows excluded from the analysis.** 343 of 10,000 transactions (3.43%) were excluded from all revenue and quantity analysis because `total_spent` could not be reconstructed. All sales metrics are based on the remaining 9,657 transactions.
+
+**Missing dates.** 94 of the 9,657 analyzed transactions (0.97%) have no valid date and carry 8,337,000 in revenue (0.95% of total). These rows are excluded from the quarterly and monthly analysis, so the four quarters add up to about 872.6M instead of the 880.9M total. Because the dates are missing, it is unknown whether it would change the quarter-to-quarter pattern.
+
+**Missing menu items.** 113 transactions (10.26M, about 1.2% of revenue) have no recoverable menu name. They are included in total revenue but excluded from product-level charts, so product revenue shares in the charts are calculated on a base that is slightly smaller than total revenue.
+
+**Missing payment method and order type.** 16.55% of revenue has no recorded payment method and 15.09% has no recorded order type. Payment and channel comparisons are based on the identified portion only.
+
+**Reconstructed values.** 1,340 quantities, 1,023 prices, and 1,197 totals were calculated from the relationship `qty × price = total_spent`.
+
+**Caramel Machiato.** Its category was set to Drinks because that was its most common label (689 of 919 transactions). The 230 transactions labeled Dessert or Food were overwritten. It is also the highest-revenue product and the only one whose price changed, so conclusions about it carry more uncertainty than the others. Whether those 230 transactions were mislabeled was not tested.
